@@ -1,0 +1,41 @@
+Movie Booking App
+
+AUTH
+- Root Admin which will be registered in DB (no api endpoint)
+- Other system admins can be registered with Root admin approval.
+- Clients (Theatre Owners) can be registered but require approval from admins.
+- Customers can be directly registered.
+- Login API based on token based auth.
+
+THEATRES
+- Setup resource
+- CRUD, filters
+
+DETAILS ABOUT MOVIES
+- CRUD, filters in a theatre
+- meta data
+
+BOOKING
+- Authenticated users can book a movie
+- Cancel, make payment
+- List (upcoming, past)
+
+REST APIS
+
+create a movie
+- POST /mba/api/v1/movies
+
+list all movies
+- GET /mba/api/v1/movies
+
+get movie by id
+- GET /mba/api/v1/movies/:id
+
+get movie by name
+- GET /mba/api/v1/movies?name={name}
+
+delete a movie
+- DELETE /mba/api/v1/movies/:id
+
+update a movie
+- PUT /mba/api/v1/movies/:id
